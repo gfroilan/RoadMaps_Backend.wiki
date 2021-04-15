@@ -10,7 +10,7 @@
 * Caching
 * Web Security Knowledge
 * Testing
-    * [CI/CD]
+    * CI/CD
 * Design and Development Principles
 * Architectural Patterns
 * Search Engines
